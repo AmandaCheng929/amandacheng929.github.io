@@ -617,22 +617,20 @@
       video: "",
       sections: [
         {
-          heading: "About the project",
+          heading: "Context",
           paragraphs: [
-            "Many common Chinese characters began as pictures. I wanted to share that quality in a way that's intuitive for any audience, with or without a background in the language. Animation lets a character transform from image to symbol in front of the viewer, which a still image can't do.",
-            "I developed a distinct art style for the piece and experimented with aligning motion to music and sound effects, so the visuals and sound reinforce each other. [Add how many characters it covers so far, or a favorite example.]"
+            "This was a rather open ended project. There were no requirements for the format, the length, the topic, etc. Therefore, I went for a topic that I've always wanted to showcase for others.",
+            "The Chinese written language is quite distinct from most common languages in the modern world. They evolved from pictures. I wanted to share that quality in a way that's intuitive for any audience, with or without a background in the language. Animation lets a character transform from image to symbol in front of the viewer, which a still image can't do.",
+            "I developed a distinct art style for the piece and experimented with aligning motion to music and sound effects, so the visuals and sound reinforce each other."
           ],
-          images: [
-            { src: "assets/img/characters-1.jpg", caption: "[Frames showing one character's transformation.]" }
-          ]
         },
         {
-          heading: "Progress",
+          heading: "Outcome",
           paragraphs: [
-            "[Add notes on storyboarding, brush tests in Procreate, or timing frames to audio.]"
+            "Here is the full video (still in progress though!). Please turn on the volume :D"
           ],
           images: [
-            { src: "assets/img/characters-progress-1.jpg", caption: "[Rough keyframes and motion arcs in Procreate.]" }
+            { src: "assets/img/anim_full.mp4", caption: "" }
           ]
         }
       ]
@@ -1091,3 +1089,52 @@ const GALLERY_HEADINGS = [
 
   dlg.addEventListener("click", function () { dlg.close(); });
 })();
+
+/* ---------- Sound toggle on videos ----------
+   Adds a small speaker button to the bottom-right corner of every video
+   on case study pages. Videos start muted (browsers require that for
+   autoplay); turning one video's sound on mutes all the others. */
+   (function () {
+    const ICON_OFF = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 9l5 6M21 9l-5 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+    const ICON_ON = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+  
+    function addToggle(video) {
+      if (video.dataset.soundToggle) return;
+      // Home cards and map thumbnails stay silent (they sit inside links)
+      if (video.closest('.work-img, .map-thumb')) return;
+      video.dataset.soundToggle = 'yes';
+      video.muted = true;
+  
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'sound-toggle';
+  
+      const update = () => {
+        btn.innerHTML = video.muted ? ICON_OFF : ICON_ON;
+        btn.setAttribute('aria-label', video.muted ? 'Turn sound on' : 'Turn sound off');
+        btn.setAttribute('aria-pressed', String(!video.muted));
+      };
+  
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        const turningOn = video.muted;
+        if (turningOn) {
+          document.querySelectorAll('video').forEach((v) => { if (v !== video) v.muted = true; });
+          if (video.paused) video.play();
+        }
+        video.muted = !turningOn;
+      });
+      video.addEventListener('volumechange', update);
+      update();
+  
+      const parent = video.parentElement;
+      if (getComputedStyle(parent).position === 'static') parent.style.position = 'relative';
+      parent.appendChild(btn);
+    }
+  
+    const scan = () => document.querySelectorAll('video').forEach(addToggle);
+    scan();
+    // content.js builds pages after load, so catch videos added later too
+    new MutationObserver(scan).observe(document.body, { childList: true, subtree: true });
+  })();

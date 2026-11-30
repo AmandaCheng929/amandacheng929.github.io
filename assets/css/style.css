@@ -579,8 +579,23 @@
   font-size: .95rem;
 }
 
-   @media print {
-     .topbar, .filters, .next { display: none; }
-     body { background: #fff; color: #000; }
-     .work, .map-frame, .tag, .work-tags > *, .case-cats > * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-   }
+@media print {
+  .topbar, .filters, .next { display: none; }
+  body { background: #fff; color: #000; }
+  .work, .map-frame, .tag, .work-tags > *, .case-cats > * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+
+/* ---------- Sound toggle ---------- */
+.sound-toggle {
+  position: absolute; right: .6rem; bottom: .6rem; z-index: 2;
+  display: grid; place-items: center;
+  width: 2rem; height: 2rem; padding: 0;
+  color: #fff;
+  background: rgb(0 0 0 / .55);
+  border: 0; border-radius: 50%;
+  cursor: pointer;
+  opacity: .8;
+  transition: opacity .15s ease;
+}
+.sound-toggle:hover,
+.sound-toggle:focus-visible { opacity: 1; }
