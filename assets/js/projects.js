@@ -399,7 +399,7 @@
   
     {
       id: "interactive-fridge",
-      title: "Fill the fridge",
+      title: "Shelf Life: An interactive stock-able fridge",
       question: "What makes certain types of interactive freedom valuable in a system?",
       year: "2025",
       categories: ["Interaction design", "Web & data"],
@@ -605,16 +605,13 @@
       categories: ["Art & storytelling"],
       cover: "assets/img/anim_cover.mp4",
       logo: "assets/img/anim_logo.png",
+      showCover: "logo",
       summary:
         "A frame-by-frame animation that reveals the pictographic origins of common Chinese characters, timed to music and sound effects.",
       role: "Animator",
       timeline: "Feb, 2026 - Present",
       team: "Solo",
       tools: ["Procreate", "Frame-by-frame animation", "Sound design"],
-      links: [
-        { label: "Watch the animation", url: "" } // [add a link]
-      ],
-      video: "",
       sections: [
         {
           heading: "Context",
