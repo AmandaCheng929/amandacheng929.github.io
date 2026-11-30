@@ -453,7 +453,7 @@
   
     {
       id: "childhood-room",
-      title: "The room that keeps shrinking",
+      title: "Scale of Memory: Reconstructing a room I outgrew",
       question: "Why does the same room feel smaller every time I return to it?",
       year: "2025",
       categories: ["Physical prototypes", "Spatial design", "Art & storytelling"],
@@ -504,7 +504,7 @@
   
     {
       id: "campus-memory-cards",
-      title: "A campus in 16 cards",
+      title: "The Shuffled Campus: A map in four feelings",
       question: "Can a map show how a place feels, not just where things are?",
       year: "2025",
       categories: ["Art & storytelling"],
@@ -543,7 +543,7 @@
     },
     {
       id: "cliff-house",
-      title: "A house that nests in the cliffs",
+      title: "Gecho: A house that nests in the cliffs",
       question: "What if a home grew softer and more private with every floor you descended?",
       year: "2025",
       categories: ["Spatial design"],
@@ -627,7 +627,7 @@
             "Here is the full video (still in progress though!). Please turn on the volume :D"
           ],
           images: [
-            { src: "assets/img/anim_full.mp4", caption: "" }
+            { src: "assets/img/anim_full.mp4", caption: "Music adpated from 'Playing Gods' by Polyphia" }
           ]
         }
       ]
@@ -635,7 +635,7 @@
   
     {
       id: "global-feminism-book",
-      title: "A children's book for a fairer world",
+      title: "The Memories Beneath: A children's book under utopic feminism",
       question: "How do you show values to children through actions instead of lecturing them?",
       year: "2025",
       categories: ["Art & storytelling"],
@@ -675,12 +675,12 @@
   
     {
       id: "consumer-culture-guide",
-      title: "A guide to consumer culture in China",
-      question: "What if an essay on consumer culture were written as a guide to fitting into it?",
+      title: "The Quick and Incomplete Guide to Consumering in 2024 China",
+      question: "How should the most useful insider knoweldge *hush hush* be passed on?",
       year: "2024",
       categories: ["Art & storytelling"],
-      cover: "assets/img/consumer_cover.png",
-      showCover: false,
+      cover: "assets/img/consumer_each/1.png",
+      showCover: true,
       summary:
         "An illustrated booklet that critiques consumer culture in China by presenting itself as a how-to guide.",
       role: "Writer, designer, and illustrator",
@@ -691,35 +691,35 @@
       video: "",
       sections: [
         {
-          heading: "About the project",
+          heading: "Context",
           paragraphs: [
-            "Instead of writing an essay, I designed a booklet that guides readers through the \"best practices\" of fitting into consumer culture, letting the format carry the critique. I drew on careful observation of everyday behavior, my own experiences, and survey responses, and turned them into visual explanations. I also challenged myself to design every page differently so the booklet never felt repetitive."
+            "Instead of writing an essay for project, I designed a booklet that guides readers through the \"best practices\" of fitting into consumer culture, letting the format carry the critique.", 
+            "Inspired by 'The Yuppie Handbook: The State-of-the Art Manual for Young Urban Professionals' by Marilee Hartley and Marissa Piesman, I drew on careful observation of everyday behavior, my own experiences, and survey responses, and turned them into visual explanations. I also challenged myself to design every page differently so the booklet never felt repetitive."
           ],
           images: [
-            { src: "assets/img/consumer_whole.png", caption: "[Selected pages.]" }
+            { src: "assets/img/consumer_whole.png", caption: "Thumbnails" }
           ],
           slideshow: {
-            seconds: 1.5,
-            width: 400,
+            seconds: 4,
+            width: 500,
             images: [
-              { src: "assets/img/meta_each/meta_1.png",     caption: "" },
-              { src: "assets/img/meta_each/meta_2.png",     caption: "" },
-              { src: "assets/img/meta_each/meta_3.png",     caption: "" },
-              { src: "assets/img/meta_each/meta_4.png",     caption: "" },
-              { src: "assets/img/meta_each/meta_5.png",     caption: "" },
-              { src: "assets/img/meta_each/meta_6.png",     caption: "" },
-              { src: "assets/img/meta_each/meta_7.png",     caption: "" },
-              { src: "assets/img/meta_each/meta_8.png",     caption: "" },
-              { src: "assets/img/meta_each/meta_9.png",     caption: "" },
-              { src: "assets/img/meta_each/meta_10.png",     caption: "" },
-              { src: "assets/img/meta_each/meta_11.png",     caption: "" },
-              { src: "assets/img/meta_each/meta_12.png",     caption: "" },
-              { src: "assets/img/meta_each/meta_13.png",     caption: "" },
-              { src: "assets/img/meta_each/meta_14.png",     caption: "" },
-              { src: "assets/img/meta_each/meta_15.png",     caption: "" },
-              { src: "assets/img/meta_each/meta_16.png",     caption: "" },
-              { src: "assets/img/meta_each/meta_17.png",     caption: "" },
-              { src: "assets/img/meta_each/meta_18.png",     caption: "" },
+              { src: "assets/img/consumer_each/1.png",     caption: "Page 1" },
+              { src: "assets/img/consumer_each/2.png",     caption: "Page 2" },
+              { src: "assets/img/consumer_each/3.png",     caption: "Page 3" },
+              { src: "assets/img/consumer_each/4.png",     caption: "Page 4" },
+              { src: "assets/img/consumer_each/5.png",     caption: "Page 5" },
+              { src: "assets/img/consumer_each/6.png",     caption: "Page 6" },
+              { src: "assets/img/consumer_each/7.png",     caption: "Page 7" },
+              { src: "assets/img/consumer_each/8.png",     caption: "Page 8" },
+              { src: "assets/img/consumer_each/9.png",     caption: "Page 9" },
+              { src: "assets/img/consumer_each/10.png",     caption: "Page 10" },
+              { src: "assets/img/consumer_each/11.png",     caption: "Page 11" },
+              { src: "assets/img/consumer_each/12.png",     caption: "Page 12" },
+              { src: "assets/img/consumer_each/13.png",     caption: "Page 13" },
+              { src: "assets/img/consumer_each/14.png",     caption: "Page 14" },
+              { src: "assets/img/consumer_each/15.png",     caption: "Page 15" },
+              { src: "assets/img/consumer_each/16.png",     caption: "Page 16" },
+              { src: "assets/img/consumer_each/17.png",     caption: "Page 17" },
             ]
           },
         },
@@ -728,8 +728,8 @@
   
     {
       id: "metamorphosis",
-      title: "Metamorphosis",
-      question: "How far can an image change, one small step at a time, and still surprise you?",
+      title: "ME-tamorphosis: For want of a better title",
+      question: "How do I find peace with the diverse themes of my identity?",
       year: "2023",
       categories: ["Art & storytelling"],
       cover: "assets/img/meta_whole_extended.jpeg",
@@ -779,8 +779,8 @@
   
     {
       id: "movies-in-wikipedia",
-      title: "Movies in Wikipedia",
-      question: "Can Wikipedia tell us what audiences care about, and what a movie is really about?",
+      title: "Movie Representation in Wikipedia",
+      question: "Were our high school teachers right about Wikipedia being an unreliable source - movie edition?",
       year: "2025",
       categories: ["Web & data"],
       cover: "assets/img/movies_cover.png",
