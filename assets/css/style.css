@@ -36,6 +36,11 @@
      --gutter: clamp(1.25rem, 4vw, 3rem);
      color-scheme: light;    /* Site always stays in light mode */
    }
+
+  /* Render the site as if the browser were at 80% zoom (laptops and desktops only) */
+  @media (min-width: 761px) {
+    html { zoom: 0.8; }
+  }
    
    /* ---------- Base ---------- */
    *, *::before, *::after { box-sizing: border-box; }
