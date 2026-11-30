@@ -15,7 +15,7 @@
     intro:
       "I'm a senior at Wellesley College, double majoring in Media Arts and Sciences and Biology, and applying to PhD programs in human-robot interaction and human-computer interaction. I keep asking the same question: what kind of experience are we creating for the person on the other side?",
     email: "ac153@wellesley.edu",
-    cv: "assets/cv.pdf", // put your CV PDF in assets/ with this name
+    cv: "assets/CV_AmandaC.pdf",
     links: [
       { label: "GitHub", url: "" }, // [add your GitHub URL]
       { label: "LinkedIn", url: "" }, // [add your LinkedIn URL]
