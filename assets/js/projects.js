@@ -1135,3 +1135,36 @@ const GALLERY_HEADINGS = [
     // content.js builds pages after load, so catch videos added later too
     new MutationObserver(scan).observe(document.body, { childList: true, subtree: true });
   })();
+  /* ---------- Loading screen ----------
+   Waits for every image, plus the first frame of every video, then
+   fades the loader out. Gives up after MAX_WAIT so a slow file never
+   keeps visitors stuck on the spinner. */
+(function () {
+  const MAX_WAIT = 8000; // milliseconds
+  document.documentElement.classList.add('is-loading');
+
+  const hide = () => {
+    const el = document.getElementById('loader');
+    document.documentElement.classList.remove('is-loading');
+    if (!el || el.classList.contains('is-done')) return;
+    el.classList.add('is-done');
+    setTimeout(() => el.remove(), 500);
+  };
+
+  const videoReady = (v) =>
+    v.readyState >= 2
+      ? Promise.resolve()
+      : new Promise((res) => {
+          v.addEventListener('loadeddata', res, { once: true });
+          v.addEventListener('error', res, { once: true });
+        });
+
+  const pageLoaded = new Promise((res) =>
+    document.readyState === 'complete' ? res() : window.addEventListener('load', res, { once: true })
+  );
+
+  pageLoaded
+    .then(() => Promise.all([...document.querySelectorAll('video')].map(videoReady)))
+    .then(hide);
+  setTimeout(hide, MAX_WAIT);
+})();

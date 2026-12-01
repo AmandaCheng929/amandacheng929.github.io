@@ -599,3 +599,25 @@
 }
 .sound-toggle:hover,
 .sound-toggle:focus-visible { opacity: 1; }
+/* ---------- Loading screen ---------- */
+.loader {
+  position: fixed; inset: 0; z-index: 100;
+  display: grid; place-items: center;
+  background: var(--bg);
+  transition: opacity .4s ease, visibility .4s ease;
+  /* Failsafe: hides itself after 10s even if the script never runs */
+  animation: loader-failsafe 0s 10s forwards;
+}
+.loader.is-done { opacity: 0; visibility: hidden; }
+html.is-loading { overflow: hidden; }   /* no scrolling behind the loader */
+
+.loader-ring {
+  width: 2.5rem; height: 2.5rem;
+  border: 3px solid var(--line);
+  border-top-color: var(--ink);
+  border-radius: 50%;
+  animation: loader-spin .8s linear infinite;
+}
+@keyframes loader-spin { to { transform: rotate(360deg); } }
+@keyframes loader-failsafe { to { opacity: 0; visibility: hidden; } }
+@media (prefers-reduced-motion: reduce) { .loader-ring { animation-duration: 2.4s; } }
