@@ -130,7 +130,7 @@
           heading: "Process",
           paragraphs: [
             "I built the full interface in Unity. The primary task lets a person see the detector's decisions, preview the robot's upcoming actions, replay past actions, and interact with the robot. A secondary task runs alongside it to measure how much mental capacity the person has left, imitating a real setting where an operator is doing other work or monitoring several robots at once.",
-            "I tried several designs and refined them over four rounds of pilot studies. The hardest decisions were about restraint: every extra piece of information could help someone understand the robot, but it could also overload them. [Add one specific design change a pilot study led you to make.]"
+            "I tried several designs and refined them over four rounds of pilot studies. The hardest decisions were about restraint: every extra piece of information could help someone understand the robot, but it could also overload them."
           ],
           images: [
             { src: "assets/img/ar-1.jpg", caption: "[The primary task view: warnings and previews of upcoming robot actions.]" },
@@ -141,7 +141,7 @@
         {
           heading: "Progress",
           paragraphs: [
-            "[Add notes on your iterative prototypes, UI wireframes, or pilot testing milestones.]"
+            
           ],
           images: [
             { src: "assets/img/ar-progress-1.jpg", caption: "[Early AR UI layout or pilot testing setup.]" }
@@ -863,9 +863,6 @@
           paragraphs: [
             "I collected flowers from around campus, dissected them, and studied their structure under the microscope to identify each species. I then sketched and labeled each one. Careful observation, looking closely before drawing conclusions, is a habit from biology that I bring to every user study."
           ],
-          images: [
-            { src: "assets/img/plants-1.jpg", caption: "[Selected labeled diagrams.]" }
-          ]
         },
         {
           heading: "Outcome",
