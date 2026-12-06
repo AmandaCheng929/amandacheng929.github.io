@@ -142,10 +142,9 @@
             "I tried several designs and refined them over four rounds of pilot studies. The hardest decisions were about restraint: every extra piece of information could help someone understand the robot, but it could also overload them."
           ],
           images: [
-            { src: "assets/img/clear_unity.png", caption: "Robot arm model in Unity.",
-              src: "assets/img/clear_libero.png", caption: "Early experimentation with augmentation in Libero Simulation",
-              src: "assets/img/clear_early.png", caption: "Early AR UI design",
-             }
+            { src: "assets/img/clear_unity.png", caption: "Robot arm model in Unity."},
+            { src: "assets/img/clear_libero.png", caption: "Early experimentation with augmentation in Libero Simulation"} ,
+            {  src: "assets/img/clear_early.png", caption: "Early AR UI design"},
           ]
         },
         {
