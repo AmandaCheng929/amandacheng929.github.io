@@ -127,30 +127,25 @@
           ]
         },
         {
-          heading: "Process",
+          heading: "Outcome",
           paragraphs: [
-            "I built the full interface in Unity. The primary task lets a person see the detector's decisions, preview the robot's upcoming actions, replay past actions, and interact with the robot. A secondary task runs alongside it to measure how much mental capacity the person has left, imitating a real setting where an operator is doing other work or monitoring several robots at once.",
-            "I tried several designs and refined them over four rounds of pilot studies. The hardest decisions were about restraint: every extra piece of information could help someone understand the robot, but it could also overload them."
+            "We ran a 12-participant study comparing our system against three baselines: full teleoperation, expert intervention, and the failure detector without the AR display.",
           ],
           images: [
-            { src: "assets/img/ar-1.jpg", caption: "[The primary task view: warnings and previews of upcoming robot actions.]" },
-            { src: "assets/img/ar-2.jpg", caption: "[The secondary task used to measure cognitive load.]" },
-            { src: "assets/img/ar-3.jpg", caption: "[An early design next to the final version.]" }
+            { src: "assets/img/clear_video.mp4", caption: "System usage." },
           ]
         },
         {
           heading: "Progress",
           paragraphs: [
-            
+            "I built the full interface in Unity. The primary task lets a person see the detector's decisions, preview the robot's upcoming actions, replay past actions, and interact with the robot. A secondary task runs alongside it to measure how much mental capacity the person has left, imitating a real setting where an operator is doing other work or monitoring several robots at once.",
+            "I tried several designs and refined them over four rounds of pilot studies. The hardest decisions were about restraint: every extra piece of information could help someone understand the robot, but it could also overload them."
           ],
           images: [
-            { src: "assets/img/ar-progress-1.jpg", caption: "[Early AR UI layout or pilot testing setup.]" }
-          ]
-        },
-        {
-          heading: "Outcome",
-          paragraphs: [
-            "We ran a 12-participant study comparing our system against three baselines: full teleoperation, expert intervention, and the failure detector without the AR display. [Add your key result in one or two sentences, with numbers if you can share them.]"
+            { src: "assets/img/clear_unity.png", caption: "Robot arm model in Unity.",
+              src: "assets/img/clear_libero.png", caption: "Early experimentation with augmentation in Libero Simulation",
+              src: "assets/img/clear_early.png", caption: "Early AR UI design",
+             }
           ]
         },
         {
