@@ -98,63 +98,7 @@
      --------------------------------------------------------- */
   
   const PROJECTS = [
-    {
-      id: "ar-robot-supervision",
-      title: "ALERT: An AR interface for better supervision of robot learning",
-      question:
-        "How much does a person need to know about a robot's decisions to step in at the right moment, without being overwhelmed?",
-      year: "In progress",
-      categories: ["Research", "Human-robot interaction", "Interaction design"],
-      cover: "assets/img/clear_cover.jpg",
-      showCover: true,
-      summary:
-        "An AR interface, used in our user studies, that shows people when a robot is likely to fail and what it plans to do next, while they juggle another task.",
-      role: "Co-lead researcher; sole developer of the interface",
-      timeline: "May, 2026 - present",
-      team: "3 student researchers, advised by Prof. Andreea Bobu (MIT CLEAR Lab)",
-      tools: ["Unity", "AR", "Python", "Robot arm", "User studies", "NASA-TLX"],
-      links: [
-        { label: "Watch the demo", url: "" } // [add a video if you have one]
-        // Paper: to be submitted to RSS 2027. Add a link once it is public.
-      ],
-      video: "",
-      sections: [
-        {
-          heading: "Context",
-          paragraphs: [
-            "Robots running learned policies can do more every year, but they still make mistakes, and the people supervising them often can't tell what's coming until it happens. Our project explored how to lower the mental and physical effort of supervising robots: deciding when a person should step in, and how the robot should communicate.",
-            "Our team trained a detector that predicts failures from the robot policy's internal states, so the robot can pause and ask for help only when needed. I led the other half of the problem: designing how that information reaches the person."
-          ]
-        },
-        {
-          heading: "Outcome",
-          paragraphs: [
-            "We ran a 12-participant study comparing our system against three baselines: full teleoperation, expert intervention, and the failure detector without the AR display.",
-          ],
-          images: [
-            { src: "assets/img/clear_video.mp4", caption: "System usage." },
-          ]
-        },
-        {
-          heading: "Progress",
-          paragraphs: [
-            "I built the full interface in Unity. The primary task lets a person see the detector's decisions, preview the robot's upcoming actions, replay past actions, and interact with the robot. A secondary task runs alongside it to measure how much mental capacity the person has left, imitating a real setting where an operator is doing other work or monitoring several robots at once.",
-            "I tried several designs and refined them over four rounds of pilot studies. The hardest decisions were about restraint: every extra piece of information could help someone understand the robot, but it could also overload them."
-          ],
-          images: [
-            { src: "assets/img/clear_unity.png", caption: "Robot arm model in Unity."},
-            { src: "assets/img/clear_libero.png", caption: "Early experimentation with augmentation in Libero Simulation"} ,
-            {  src: "assets/img/clear_early.png", caption: "Early AR UI design"},
-          ]
-        },
-        {
-          heading: "Reflection",
-          paragraphs: [
-            "Better information helped, but supervision still asked a lot of people. The robot could tell people more about itself, yet it still understood almost nothing about them. That gap, between what robots show and what they can read from the people around them, is what I want to study in graduate school."
-          ]
-        }
-      ]
-    },
+    
   
     {
       id: "tangible-task-tokens",
@@ -275,6 +219,63 @@
           heading: "Reflection",
           paragraphs: [
             "This was one of my first experiences narrowing a design down from a very broad range of possibilities to one that served a specific group of people. Talking with people directly, pitching ideas to them, and building prototypes taught me to treat their feedback as the guide, while weighing what would be realistic to build in the real world. I now start every research project the same way: by asking the people involved what they actually need."
+          ]
+        }
+      ]
+    },
+    {
+      id: "ar-robot-supervision",
+      title: "ALERT: An AR interface for better supervision of robot learning",
+      question:
+        "How much does a person need to know about a robot's decisions to step in at the right moment, without being overwhelmed?",
+      year: "In progress",
+      categories: ["Research", "Human-robot interaction", "Interaction design"],
+      cover: "assets/img/clear_cover.jpg",
+      showCover: true,
+      summary:
+        "An AR interface, used in our user studies, that shows people when a robot is likely to fail and what it plans to do next, while they juggle another task.",
+      role: "Co-lead researcher; sole developer of the interface",
+      timeline: "May, 2026 - present",
+      team: "3 student researchers, advised by Prof. Andreea Bobu (MIT CLEAR Lab)",
+      tools: ["Unity", "AR", "Python", "Robot arm", "User studies", "NASA-TLX"],
+      links: [
+        { label: "Watch the demo", url: "" } // [add a video if you have one]
+        // Paper: to be submitted to RSS 2027. Add a link once it is public.
+      ],
+      video: "",
+      sections: [
+        {
+          heading: "Context",
+          paragraphs: [
+            "Robots running learned policies can do more every year, but they still make mistakes, and the people supervising them often can't tell what's coming until it happens. Our project explored how to lower the mental and physical effort of supervising robots: deciding when a person should step in, and how the robot should communicate.",
+            "Our team trained a detector that predicts failures from the robot policy's internal states, so the robot can pause and ask for help only when needed. I led the other half of the problem: designing how that information reaches the person."
+          ]
+        },
+        {
+          heading: "Outcome",
+          paragraphs: [
+            "We ran a 12-participant study comparing our system against three baselines: full teleoperation, expert intervention, and the failure detector without the AR display.",
+          ],
+          images: [
+            { src: "assets/img/clear_video.mp4", caption: "System usage." },
+          ]
+        },
+        {
+          heading: "Progress",
+          paragraphs: [
+            "I built the full interface in Unity. The primary task lets a person see the detector's decisions, preview the robot's upcoming actions, replay past actions, and interact with the robot. A secondary task runs alongside it to measure how much mental capacity the person has left, imitating a real setting where an operator is doing other work or monitoring several robots at once.",
+            "I tried several designs and refined them over four rounds of pilot studies. The hardest decisions were about restraint: every extra piece of information could help someone understand the robot, but it could also overload them."
+          ],
+          images: [
+            { src: "assets/img/clear_unity.png", caption: "Robot arm model in Unity."},
+            { src: "assets/img/clear_libero.png", caption: "Early experimentation with augmentation in Libero Simulation"} ,
+            {  src: "assets/img/clear_early.png", caption: "Early AR UI design"},
+          ]
+        },
+        {
+          heading: "Reflection",
+          paragraphs: [
+            "Better information helped, but supervision still asked a lot of people. The robot could tell people more about itself, yet it still understood almost nothing about them. That gap, between what robots show and what they can read from the people around them, is what I want to study in graduate school."
           ]
         }
       ]
@@ -428,15 +429,6 @@
           ]
         },
         {
-          heading: "Progress",
-          paragraphs: [
-            "[Add details on grid placement logic, asset illustrations, or UI layout iterations.]"
-          ],
-          images: [
-            { src: "assets/img/fridge-progress-1.jpg", caption: "[Early wireframe and grocery item sprites.]" }
-          ]
-        },
-        {
           heading: "Reflection",
           paragraphs: [
             "Freedom and intuitiveness pull against each other. The more choices you give people, the more carefully you have to design for every one of them, the same tension I study in human-robot interaction."
@@ -479,12 +471,12 @@
         {
           heading: "Progress",
           paragraphs: [
-            "[Add notes on measuring proportions from memory or cutting and assembling the foam pieces.]"
+            
           ],
           images: [
-            { src: "assets/img/room_sketch.png", caption: "[Perspective sketches from memory.]" },
-            { src: "assets/img/room_model.png", caption: "[Floor plans and maps.]" },
-            { src: "assets/img/room_whole.jpeg", caption: "[The final foam model.]" }
+            { src: "assets/img/room_sketch.png", caption: "Perspective sketches from memory." },
+            { src: "assets/img/room_model.png", caption: "Floor plans and maps." },
+            { src: "assets/img/room_whole.jpeg", caption: "The final foam model." }
           ]
         },
         {
@@ -580,7 +572,6 @@
           ],
           images: [
             { src: "assets/img/building_pers.png", caption: "Experimenting with perspective for better visual display" },
-            { src: "assets/img/cliff-progress-2.jpg", caption: "[Early floor plan variations.]" }
           ]
         },
         {
@@ -650,7 +641,7 @@
             "We also thought carefully about our audience. We wanted it to feel like a book made for children, not a book made for a class."
           ],
           images: [
-            { src: "assets/img/children_cover.png", caption: "[A spread from the book.]" }
+            { src: "assets/img/children_cover.png", caption: "A spread from the book." }
           ]
         },
         {
@@ -804,27 +795,6 @@
             "The genre labels from IMDb became training data for scoring plot summaries, so each movie gets a score for how strongly its plot represents each genre, instead of a single label. A movie can be mostly drama, partly thriller, and a little romance.",
             "The app has three main pages. Movies in Wikipedia compares pageviews across genres and against each film's rating, popularity, and revenue. Film Genre Classification shows the top films in each genre and the plot keywords that characterize it. Movie Composition lets visitors pick up to ten movies and compare their genre scores side by side. A Show Process mode in the sidebar reveals the datasets and steps behind every page, so visitors can see how each result was made."
           ],
-          images: [
-            { src: "assets/img/movies-1.jpg", caption: "[Pageviews compared with IMDb rating, popularity, and revenue.]" },
-            { src: "assets/img/movies-2.jpg", caption: "[Top films and plot keywords for one genre.]" },
-            { src: "assets/img/movies-3.jpg", caption: "[Comparing the genre makeup of several movies.]" }
-          ]
-        },
-        {
-          heading: "Progress",
-          paragraphs: [
-            "Building the Show Process mode meant documenting every step as I went: cleaning and joining datasets of different shapes, deciding which movies had enough data to keep, and checking that the genre scores matched my intuition about well-known films."
-          ],
-          images: [
-            { src: "assets/img/movies-progress-1.jpg", caption: "[The Show Process view of a page.]" },
-            { src: "assets/img/movies-progress-2.jpg", caption: "[Exploratory plots before building the app.]" }
-          ]
-        },
-        {
-          heading: "Outcome",
-          paragraphs: [
-            "[Add what you found: was the hypothesis about 21st-century films supported? How closely did pageviews track IMDb ratings, popularity, or revenue? One or two concrete findings make this section.]"
-          ]
         },
         {
           heading: "Reflection",
